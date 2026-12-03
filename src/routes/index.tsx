@@ -40,14 +40,14 @@ const niveis = [
     id: 1,
     etiqueta: "Etiqueta I",
     nome: "Ensino Fundamental I",
-    descricao: "Anos 1 a 5 · alfabetização e as primeiras classes de palavras.",
+    descricao: "Do 1º ao 5º ano · alfabetização e as primeiras classes de palavras.",
     classe: "bg-p1-soft text-p1",
   },
   {
     id: 2,
     etiqueta: "Etiqueta II",
     nome: "Ensino Fundamental II",
-    descricao: "Anos 6 a 9 · frases, concordância e pontuação.",
+    descricao: "Do 6º ao 9º ano · frases, concordância e pontuação.",
     classe: "bg-p2-soft text-p2",
   },
   {
@@ -142,7 +142,7 @@ function Inicio() {
               <li className="border-l-2 border-dashed border-line pl-4">
                 <p className="font-display text-lg font-semibold text-ink">3. Resolva os exercícios</p>
                 <p className="mt-1 max-w-[52ch] text-pretty text-muted">
-                  Múltipla escolha, verdadeiro ou falso e questões dissertativas. Você recebe nota, feedback e
+                  Múltipla escolha e verdadeiro ou falso. Você recebe nota, feedback e
                   a explicação da resposta.
                 </p>
               </li>
@@ -163,7 +163,7 @@ function Inicio() {
               <div className="rounded-md border border-line p-4">
                 <dt className="font-mono text-[11px] uppercase tracking-wide text-muted">Professor</dt>
                 <dd className="mt-1 text-sm text-ink">
-                  Estuda os mesmos conteúdos, responde exercícios e acompanha o próprio desempenho.
+                 Publicar conteúdos, exercícios e corrigi-los de maneira descomplicada.
                 </dd>
               </div>
             </dl>
